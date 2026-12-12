@@ -1,9 +1,9 @@
 ---
-name: keith-video
+name: director
 description: "Direct, create, render or revise short videos in Keith's two styles. Use for his music-led Motion films, product launches, kinetic typography and AFROTECH-style edits, or his painted Mixed Media films, paper collage, stop motion and The Bible Dept-style shorts. Also use for storyboards, sound edits, format adaptations and shot repairs in these styles."
 ---
 
-# Keith's Video Director
+# Director
 
 Give the viewer one thing worth following. Find the frame where they understand what changed. Spend the production effort there.
 
