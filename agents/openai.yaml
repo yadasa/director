@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keith's Video Director"
+  short_description: "Make films in Keith's Motion or Mixed Media style"
+  default_prompt: "Use $keith-video to choose the style that fits my brief and render the finished video."
