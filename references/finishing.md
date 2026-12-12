@@ -1,6 +1,8 @@
 # Rendering and checks
 
-Choose the renderer to suit the shot. Keep a requested or working pipeline. FFrames can handle a repeatable timeline, typography and camera. A compositor can hold the masks, backgrounds and film finish. For new painted poses, specify the fixed landmarks, actor, contact and one change from the adjacent drawing. Inspect the actual result against both neighbors. The helper below assembles finished frames and audits films. Create the art, animation and mix in the project's tools.
+Use FFrames for new timelines and exports by default, including the timing test. Inspect the nearest working project’s Cargo manifest, lockfile and renderer environment before installing dependencies. Verify a short render with the real soundtrack. Keep the frame clock, shot boundaries and layer order in the FFrames composition. Prepare drawings, mattes, textures and sound in appropriate craft tools. Use FFmpeg for inspection, encoding or delivery when useful. Keep the executable or command that produced each review copy.
+
+If FFrames is unavailable, try the existing toolchain and a small build first. Report the precise blocker and keep going on art and sound. Avoid silently substituting Remotion. Follow the requested renderer for an explicitly scoped repair or another user-specified workflow.
 
 ## Encode a new MP4
 

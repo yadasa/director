@@ -7,6 +7,8 @@ description: "Direct, create, render or revise short videos in Keith's two style
 
 Give the viewer one thing worth following. Find the frame where they understand what changed. Spend the production effort there.
 
+For new films, use **FFrames** for the timeline, motion tests and full exports. Follow a different renderer when Keith asks for one. Check the toolchain before production. Keep “show me” requests and feedback part of the active edit unless Keith asks to stop.
+
 ## Choose the direction
 
 Honor the named style, the supplied cut or the latest approved reference. Otherwise choose by what the viewer needs to see. Say which direction you chose and why in one sentence, then proceed.
@@ -22,10 +24,12 @@ The linked guides include original frame studies and both first-person notebooks
 
 ## Direct the film
 
+For a new film, take the [first-cut pass](references/first-cut.md) before committing to the art. Research the audience and the product, mark the musical payoff, build and critique an illustrated board, then prove the hardest transition with sound. For a specific repair, apply only the relevant checks.
+
 1. **Know the job.** For “make a video,” carry the work through an actual playable export. For a still, treatment, board, diagnosis or specific repair, deliver that scope. Inspect the brief, real product, supplied assets, exact recording and approved version. Separate fixed facts, choices and timing from what you can invent. Resolve routine gaps yourself. Ask only for essential missing inputs that would materially change the result.
 2. **Find the change.** Write a working sentence about the viewer, what they want and the visible or audible evidence they get. Watch supplied references at speed, muted, sound alone and around the crucial frames as access permits. Identify what each taught you about anticipation, contact and recovery. Try different causes for the strongest moment. Commit to the one that tells us most about this subject.
 3. **Board the difficult part.** For each turn, record the frame range, what the viewer knows, the last clear image, the action or contact, the first clear result, the eye's target, the words that must read and the sound that lands. Give the result time. Prototype the riskiest join at viewing size with both neighboring shots and the actual audio. Check it against the rough cut of the whole idea.
-4. **Build for revision.** Keep source art, subject, masks, backgrounds, type, camera, finish, voice, music and effects independently adjustable where present. Use a single named timeline. Count frames from zero with an exclusive out point. Time the instant of recognition or contact, then work backward through the approach. Allow pauses. Keep the requested tools and delivery specifications. Choose the medium, renderer and frame rate to suit the shot when open.
+4. **Build for revision.** Keep source art, subject, masks, backgrounds, type, camera, finish, voice, music and effects independently adjustable where present. Use a single named timeline. Count frames from zero with an exclusive out point. Time the instant of recognition or contact, then work backward through the approach. Allow pauses. Keep the requested tools and delivery specifications.
 5. **Protect the take.** Translate a note into the affected frames, the property to change, what stays fixed and what will demonstrate the fix. Retrieve the exact approved cut. Apply the latest decision to dependent shots, cues and automation. Compare both neighbors and the protected remainder. Save a separate version. Recompose each aspect ratio and retime each new recording.
 
 For scripts and screen copy, keep Keith's voice, confidence, details and claims. Read essential words aloud at speed. Cut any explanation the action already supplied. Consult [StoryScope, §4.1](https://arxiv.org/html/2604.03136v6) as an editorial reference for structure and restraint. It studies fiction.
